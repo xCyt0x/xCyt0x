@@ -21,7 +21,7 @@ I’m **xCyt0x**. My work spans **automotive systems and digital projects**. I w
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/6877e9284afd1234213d5e369943cdca6a9aaba1/assets/profile/project-factorasion-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/6877e9284afd1234213d5e369943cdca6a9aaba1/assets/profile/project-factorasion-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/6877e9284afd1234213d5e369943cdca6a9aaba1/assets/profile/project-factorasion-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/6877e9284afd1234213d5e369943cdca6a9aaba1/assets/profile/project-factorasion.svg" width="48%" alt="Factorasion · Private beta · In development"></picture>
+  <a href="https://factorasion.com/"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/be0f1eebd1ed782a7b176770ed55a0eb14f62c02/assets/profile/project-factorasion-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/be0f1eebd1ed782a7b176770ed55a0eb14f62c02/assets/profile/project-factorasion-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/be0f1eebd1ed782a7b176770ed55a0eb14f62c02/assets/profile/project-factorasion-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/be0f1eebd1ed782a7b176770ed55a0eb14f62c02/assets/profile/project-factorasion.svg" width="48%" alt="Factorasion — public beta at factorasion.com"></picture></a>
 </p>
 
 **KG Premium** is where I share technical resources for BMW and offer digital tools through the [shop](https://kgpremium.com/shop). 
@@ -37,7 +37,11 @@ The site brings together my automotive portfolio, digital product delivery, and 
 
 </details>
 
-**Factorasion · Private beta** is a Windows desktop app for small-business accounting, invoices, and quotes.
+**Factorasion · Public beta** is a Windows app for small-business invoicing, accounting, and stock. It is built for shops, repair workshops, cafés, and small factories. [Visit factorasion.com](https://factorasion.com/).
+
+- **Everyday work** covers invoices, quotes, stock, cheques, and repair intake, in Persian and English, with light and dark themes.
+- **Teams and branches** have their own staff accounts with roles, and every branch keeps its data under its own encryption key.
+- **Cloud and web** bring end-to-end encrypted sync, a web panel for checking the business from a phone, and a live dollar rate that keeps dollar-linked prices current.
 
 ## Connect
 
@@ -68,7 +72,7 @@ The snapshot covers **16 August–14 November 2026 (UTC)**. It uses the totals v
 
 من **xCyt0x** هستم. در زمینهٔ سیستم‌های خودرو و پروژه‌های دیجیتال کار می‌کنم و چند حوزهٔ دیگر را هم در دست بررسی دارم. روی خودروهای برندهای مختلف کار می‌کنم. تحلیل خطاهای BMW، بررسی یونیت‌ها و کدینگ خودرو بخشی از کار من است. [KG Premium](https://kgpremium.com/) یکی از پروژه‌هایم برای انتشار منابع تخصصی و ابزارهای دیجیتال است.
 
-**فاکتوراسیون · بتای خصوصی** اپلیکیشن ویندوزی حسابداری، فاکتور و پیش‌فاکتور کسب‌وکارهاست.
+**فاکتوراسیون · بتای عمومی** برنامهٔ ویندوزی فاکتور، حسابداری و انبار برای فروشگاه‌ها، تعمیرگاه‌ها، کافه‌ها و کارگاه‌های کوچک است؛ با حساب کارکنان و نقش‌های جدا، شعبه‌هایی که هرکدام کلید رمز خودشان را دارند، همگام‌سازی رمزنگاری‌شده، پنل وب و دلار زنده برای قیمت‌گذاری دلاری. [factorasion.com](https://factorasion.com/)
 
 [نمونه‌کارهای خودرو](https://kgpremium.com/contact#about) · [فروشگاه دیجیتال](https://kgpremium.com/shop) · [راه‌های ارتباط](https://kgpremium.com/contact)
 
