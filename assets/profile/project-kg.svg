@@ -36,7 +36,7 @@
 <g clip-path="url(#frame)">
   <rect width="550" height="160" fill="url(#surface)"/>
   <ellipse cx="468" cy="57" rx="230" ry="125" fill="url(#turquoise)" opacity="0.75"/>
- <g transform="translate(388 52) scale(0.46)" fill="none" stroke="#54d6ca" stroke-opacity=".20" stroke-width="3.48" stroke-linejoin="round"><path d="M8 8h23v42L70 8h30L53 58l46 43H66L31 67v34H8V8Z"/><path d="M153 31a39 39 0 1 0 0 48V57h-33"/><circle cx="81" cy="56" r="10"/></g>
+ <g transform="translate(388 52) scale(0.46)" opacity=".15"><path fill="#54d6ca" d="M8 8h23v42L70 8h30L53 58l46 43H66L31 67v34H8V8Z"/><path stroke="#54d6ca" stroke-width="22" fill="none" d="M153 31a39 39 0 1 0 0 48V57h-33"/></g>
  <rect x="375" width="175" height="160" fill="url(#grid)"/>
  <path d="M438 16h83v10m0 114v10h-36" fill="none" stroke="#8fc4c6" stroke-opacity=".42"/>
  <circle cx="528" cy="131" r="2" fill="#7fe0d8" fill-opacity=".65"/>
