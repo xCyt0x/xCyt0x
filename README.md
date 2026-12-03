@@ -3,7 +3,7 @@
   <picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/identity-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/identity-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/identity-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/identity.svg" width="1200" alt="xCyt0x — automotive systems, digital projects and exploration"></picture>
 </p>
 
-I’m **xCyt0x**. My work spans **automotive systems and digital projects**. I work across vehicle makes, with a focus on BMW fault analysis, electronic control units, and vehicle coding. I’m exploring other areas before sharing them publicly.
+I’m **xCyt0x**. My work spans **automotive systems, software, and digital projects**. I work across vehicle makes, with a focus on BMW fault analysis, electronic control units, and vehicle coding. I also build software: [Factorasion](https://factorasion.com/), a Windows accounting app for small businesses, is now in public beta. A few other areas are still in exploration before I share them publicly.
 
 [Focus](#focus) · [Projects](#projects) · [Connect](#connect) · [Activity](#activity)
 
@@ -16,7 +16,7 @@ I’m **xCyt0x**. My work spans **automotive systems and digital projects**. I w
 ## Projects
 
 <p align="center">
-  <a href="https://kgpremium.com/"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-kg-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-kg-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-kg-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-kg.svg" width="48%" alt="KG Premium — BMW technical resources and digital tools"></picture></a>
+  <a href="https://kgpremium.com/"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/214d22202dced5e649ce88314ce4a2e394999843/assets/profile/project-kg-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/214d22202dced5e649ce88314ce4a2e394999843/assets/profile/project-kg-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/214d22202dced5e649ce88314ce4a2e394999843/assets/profile/project-kg-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/214d22202dced5e649ce88314ce4a2e394999843/assets/profile/project-kg.svg" width="48%" alt="KG Premium — BMW technical resources and digital tools"></picture></a>
   <picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-future-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-future-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-future-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/project-future.svg" width="48%" alt="In exploration — new areas, pre-launch"></picture>
 </p>
 
@@ -46,7 +46,7 @@ The site brings together my automotive portfolio, digital product delivery, and 
 ## Connect
 
 <p align="center">
-  <a href="https://kgpremium.com/contact"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact.svg" width="48%" alt="Contact xCyt0x"></picture></a>
+  <a href="mailto:xcyt0xx@gmail.com"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-contact.svg" width="48%" alt="Email xCyt0x"></picture></a>
   <a href="https://twitter.com/xCyt0x"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-x-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-x-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-x-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-x.svg" width="48%" alt="xCyt0x on X"></picture></a>
   <br>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-rail-still.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-rail.svg" width="96%" alt=""></picture>
@@ -55,7 +55,7 @@ The site brings together my automotive portfolio, digital product delivery, and 
   <a href="https://www.reddit.com/user/xCyt0x/"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-reddit-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-reddit-still.svg"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-reddit-mobile.svg"><img src="https://raw.githubusercontent.com/xCyt0x/xCyt0x/de115fdc29010513cf84b4de7b10125ce45cdc9a/assets/profile/connect-reddit.svg" width="48%" alt="Reddit"></picture></a>
 </p>
 
-[Contact](https://kgpremium.com/contact) · [X](https://twitter.com/xCyt0x) · [Instagram](https://www.instagram.com/kamranghezavati/) · [Reddit](https://www.reddit.com/user/xCyt0x/)
+[Email](mailto:xcyt0xx@gmail.com) · [X](https://twitter.com/xCyt0x) · [Instagram](https://www.instagram.com/kamranghezavati/) · [Reddit](https://www.reddit.com/user/xCyt0x/)
 
 ## Activity
 
@@ -70,11 +70,11 @@ The snapshot covers **16 August–14 November 2026 (UTC)**. It uses the totals v
 
 <div dir="rtl" align="right" lang="fa">
 
-من **xCyt0x** هستم. در زمینهٔ سیستم‌های خودرو و پروژه‌های دیجیتال کار می‌کنم و چند حوزهٔ دیگر را هم در دست بررسی دارم. روی خودروهای برندهای مختلف کار می‌کنم. تحلیل خطاهای BMW، بررسی یونیت‌ها و کدینگ خودرو بخشی از کار من است. [KG Premium](https://kgpremium.com/) یکی از پروژه‌هایم برای انتشار منابع تخصصی و ابزارهای دیجیتال است.
+من **xCyt0x** هستم. در زمینهٔ سیستم‌های خودرو، نرم‌افزار و پروژه‌های دیجیتال کار می‌کنم و چند حوزهٔ دیگر را هم در دست بررسی دارم. روی خودروهای برندهای مختلف کار می‌کنم. تحلیل خطاهای BMW، بررسی یونیت‌ها و کدینگ خودرو بخشی از کار من است. [KG Premium](https://kgpremium.com/) یکی از پروژه‌هایم برای انتشار منابع تخصصی و ابزارهای دیجیتال است.
 
 **فاکتوراسیون · بتای عمومی** برنامهٔ ویندوزی فاکتور، حسابداری و انبار برای فروشگاه‌ها، تعمیرگاه‌ها، کافه‌ها و کارگاه‌های کوچک است؛ با حساب کارکنان و نقش‌های جدا، شعبه‌هایی که هرکدام کلید رمز خودشان را دارند، همگام‌سازی رمزنگاری‌شده، پنل وب و دلار زنده برای قیمت‌گذاری دلاری. [factorasion.com](https://factorasion.com/)
 
-[نمونه‌کارهای خودرو](https://kgpremium.com/contact#about) · [فروشگاه دیجیتال](https://kgpremium.com/shop) · [راه‌های ارتباط](https://kgpremium.com/contact)
+[نمونه‌کارهای خودرو](https://kgpremium.com/contact#about) · [فروشگاه دیجیتال](https://kgpremium.com/shop) · [ایمیل](mailto:xcyt0xx@gmail.com)
 
 </div>
 </details>
